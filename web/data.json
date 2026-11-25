@@ -1,84 +1,84 @@
 {
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "repos": [
     {
       "repo": "vllm-project/vllm",
-      "stars": 97451,
+      "stars": 97521,
       "delta_24h": 0,
-      "forks": 25211,
-      "open_issues": 11046,
+      "forks": 25255,
+      "open_issues": 11121,
       "language": "Python",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
     },
     {
       "repo": "huggingface/transformers",
-      "stars": 169279,
+      "stars": 169293,
       "delta_24h": 0,
-      "forks": 35278,
-      "open_issues": 1140,
+      "forks": 35288,
+      "open_issues": 1151,
       "language": "Python",
       "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and "
     },
     {
       "repo": "langchain-ai/langchain",
-      "stars": 149959,
+      "stars": 149962,
       "delta_24h": 0,
-      "forks": 25163,
-      "open_issues": 778,
+      "forks": 25164,
+      "open_issues": 782,
       "language": "Python",
       "description": "The agent engineering platform."
     },
     {
       "repo": "openai/openai-python",
-      "stars": 32227,
+      "stars": 32236,
       "delta_24h": 0,
-      "forks": 5872,
+      "forks": 5833,
       "open_issues": 111,
       "language": "Python",
       "description": "The official Python library for the OpenAI API"
     },
     {
       "repo": "unslothai/unsloth",
-      "stars": 80120,
+      "stars": 80205,
       "delta_24h": 0,
-      "forks": 7459,
-      "open_issues": 550,
+      "forks": 7468,
+      "open_issues": 597,
       "language": "Python",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FL"
     },
     {
       "repo": "deepseek-ai/DeepSeek-V3",
-      "stars": 104888,
+      "stars": 104899,
       "delta_24h": 0,
       "forks": 16733,
-      "open_issues": 337,
+      "open_issues": 340,
       "language": "Python",
       "description": ""
     },
     {
       "repo": "ggerganov/llama.cpp",
-      "stars": 136118,
+      "stars": 136180,
       "delta_24h": 0,
-      "forks": 26008,
-      "open_issues": 2654,
+      "forks": 26053,
+      "open_issues": 2650,
       "language": "C++",
       "description": "LLM inference in C/C++"
     },
     {
       "repo": "BerriAI/litellm",
-      "stars": 63787,
+      "stars": 63854,
       "delta_24h": 0,
-      "forks": 13507,
-      "open_issues": 5511,
+      "forks": 13542,
+      "open_issues": 5480,
       "language": "Python",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tra"
     },
     {
       "repo": "ollama/ollama",
-      "stars": 187955,
+      "stars": 188037,
       "delta_24h": 0,
-      "forks": 19163,
-      "open_issues": 4738,
+      "forks": 19181,
+      "open_issues": 4758,
       "language": "Go",
       "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
     }
@@ -86,140 +86,140 @@
   "hf_trending": [
     {
       "id": "thinkingmachines/Inkling-2-Mini",
-      "downloads": 41888,
-      "likes": 5574,
+      "downloads": 69042,
+      "likes": 5830,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "unsloth/Inkling-2-Mini-GGUF",
-      "downloads": 1292888,
-      "likes": 1151,
+      "downloads": 1913407,
+      "likes": 1278,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "inworld/voice-isolator",
-      "downloads": 0,
-      "likes": 755,
+      "downloads": 12733,
+      "likes": 827,
       "pipeline_tag": "audio-to-audio"
     },
     {
       "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "downloads": 329497,
-      "likes": 683,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-      "downloads": 3132,
-      "likes": 1048,
-      "pipeline_tag": "image-text-to-text"
-    },
-    {
-      "id": "higurashi-ai/Haru-4B",
-      "downloads": 9087,
-      "likes": 945,
-      "pipeline_tag": "audio-to-audio"
-    },
-    {
-      "id": "tencent/Hy4-flash",
-      "downloads": 7696,
-      "likes": 660,
+      "downloads": 573775,
+      "likes": 764,
       "pipeline_tag": "image-text-to-text"
     },
     {
       "id": "SulphurAI/Sulphur-3",
-      "downloads": 133732,
-      "likes": 862,
+      "downloads": 160965,
+      "likes": 952,
       "pipeline_tag": ""
     },
     {
-      "id": "sensenova/SenseNova-Loop-9B",
-      "downloads": 2036,
-      "likes": 654,
+      "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+      "downloads": 3529,
+      "likes": 1079,
       "pipeline_tag": "image-text-to-text"
     },
     {
-      "id": "apple/FastFrames-L",
+      "id": "higurashi-ai/Haru-4B",
+      "downloads": 9575,
+      "likes": 980,
+      "pipeline_tag": "audio-to-audio"
+    },
+    {
+      "id": "tencent/Hy4-flash",
+      "downloads": 9167,
+      "likes": 683,
+      "pipeline_tag": "image-text-to-text"
+    },
+    {
+      "id": "apple/DepthPro2",
       "downloads": 0,
-      "likes": 575,
-      "pipeline_tag": "text-to-video"
+      "likes": 1201,
+      "pipeline_tag": "depth-estimation"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "downloads": 3024745,
+      "likes": 13339,
+      "pipeline_tag": "image-to-video"
     }
   ],
   "pypi": [
     {
       "package": "openai",
-      "downloads_last_day": 15484456,
-      "downloads_last_week": 94791561,
-      "downloads_last_month": 384865035
+      "downloads_last_day": 14840617,
+      "downloads_last_week": 93905147,
+      "downloads_last_month": 391426928
     },
     {
       "package": "anthropic",
-      "downloads_last_day": 8323436,
-      "downloads_last_week": 51535402,
-      "downloads_last_month": 210858309
+      "downloads_last_day": 8860513,
+      "downloads_last_week": 51852297,
+      "downloads_last_month": 215481384
     },
     {
       "package": "langchain",
-      "downloads_last_day": 5756800,
-      "downloads_last_week": 37588359,
-      "downloads_last_month": 156328082
+      "downloads_last_day": 5639654,
+      "downloads_last_week": 37572809,
+      "downloads_last_month": 156923126
     },
     {
       "package": "transformers",
-      "downloads_last_day": 4336422,
-      "downloads_last_week": 27802727,
-      "downloads_last_month": 120296162
+      "downloads_last_day": 4463649,
+      "downloads_last_week": 27957632,
+      "downloads_last_month": 121994561
     },
     {
       "package": "accelerate",
-      "downloads_last_day": 960565,
-      "downloads_last_week": 6254844,
-      "downloads_last_month": 24593781
+      "downloads_last_day": 1032511,
+      "downloads_last_week": 6290301,
+      "downloads_last_month": 25063265
     },
     {
       "package": "sentence-transformers",
-      "downloads_last_day": 823115,
-      "downloads_last_week": 5325889,
-      "downloads_last_month": 22374850
+      "downloads_last_day": 882973,
+      "downloads_last_week": 5352500,
+      "downloads_last_month": 22690929
     },
     {
       "package": "vllm",
-      "downloads_last_day": 101882,
-      "downloads_last_week": 685956,
-      "downloads_last_month": 2796606
+      "downloads_last_day": 112384,
+      "downloads_last_week": 698242,
+      "downloads_last_month": 2831155
     },
     {
       "package": "llama-index",
-      "downloads_last_day": 70075,
-      "downloads_last_week": 406497,
-      "downloads_last_month": 1732836
+      "downloads_last_day": 69057,
+      "downloads_last_week": 404079,
+      "downloads_last_month": 1772238
     }
   ],
   "lmsys_arena": [
     {
       "rank": 1,
       "model": "deepseek-ai/DeepSeek-R1",
-      "elo": "14,484 likes"
+      "elo": "14,485 likes"
     },
     {
       "rank": 2,
       "model": "meta-llama/Llama-3.1-8B-Instruct",
-      "elo": "9,090 likes"
+      "elo": "9,099 likes"
     },
     {
       "rank": 3,
       "model": "meta-llama/Meta-Llama-3-8B",
-      "elo": "6,815 likes"
+      "elo": "6,817 likes"
     },
     {
       "rank": 4,
       "model": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-      "elo": "6,659 likes"
+      "elo": "6,668 likes"
     },
     {
       "rank": 5,
       "model": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "elo": "6,594 likes"
+      "elo": "6,634 likes"
     },
     {
       "rank": 6,
@@ -229,17 +229,17 @@
     {
       "rank": 7,
       "model": "openai/gpt-oss-120b",
-      "elo": "5,559 likes"
+      "elo": "5,563 likes"
     },
     {
       "rank": 8,
       "model": "openai/gpt-oss-20b",
-      "elo": "5,344 likes"
+      "elo": "5,347 likes"
     },
     {
       "rank": 9,
       "model": "zai-org/GLM-5.2",
-      "elo": "5,219 likes"
+      "elo": "5,221 likes"
     },
     {
       "rank": 10,
